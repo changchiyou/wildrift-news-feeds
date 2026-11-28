@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:58:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:06:35 +0000</lastBuildDate>
     <item>
       <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
       <link>https://x.com/wildrift/status/2126511453045674327</link>
@@ -124,18 +124,6 @@ https://t.co/Z8C1XalZ9c </description>
     </item>
     <item>
       <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2125152544804483535</link>
-      <description>Pure passion, epic plays. The squads stepped up to the SMASH stage and left it all on the Rift. Who were you rooting for?! 🏆 #wildrift #SMASH </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2125152544804483535</guid>
-      <pubDate>Tue, 24 Nov 2026 09:00:24 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HX4O-g8X0AAVGnX.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HX4O-g_XEAApDFN.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HX4O-hdX0AAMA_N.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
       <link>https://x.com/wildrift/status/2125132406076133887</link>
       <description>Straight out of the Rift and into SMASH! Our cosplayers brought the heat. Did you spot your main in these pics? 👀 #wildrift #SMASH </description>
       <guid isPermaLink="false">https://x.com/wildrift/status/2125132406076133887</guid>
@@ -177,15 +165,6 @@ https://t.co/Z8C1XalZ9c </description>
       </media:group>
     </item>
     <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X</title>
-      <link>https://x.com/wildrift/status/2124400888278331805</link>
-      <description>RT @riotgames: Whether it’s making K/DA stickers or talking about her love for Yunara, @FURRYPE4CH has you covered.
-
-Thanks for being a par…</description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2124400888278331805</guid>
-      <pubDate>Sun, 22 Nov 2026 07:13:35 +0000</pubDate>
-    </item>
-    <item>
       <title>League of Legends: Wild Rift (@wildrift) reply to @PapaSmoothie on X</title>
       <link>https://x.com/wildrift/status/2124397159609258308</link>
       <description>@PapaSmoothie is giving us big updates about Wild Rift 2027! Come and watch!!!</description>
@@ -198,6 +177,17 @@ Thanks for being a par…</description>
       <description>Wooohoooo the show keeps smashing!!</description>
       <guid isPermaLink="false">https://x.com/wildrift/status/2124385272565780816</guid>
       <pubDate>Sun, 22 Nov 2026 06:11:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2124306933028925618</link>
+      <description>The energy continues! Check today's schedule to see when your favorite creators and community champs take the stage. See you on the stream 📺✨
+https://t.co/Es0ymqDQ8B </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2124306933028925618</guid>
+      <pubDate>Sun, 22 Nov 2026 01:00:15 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HXsN5dpW0AA4AGS.jpg" medium="image"/>
+      </media:group>
     </item>
     <item>
       <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
@@ -227,6 +217,19 @@ Thanks for being a par…</description>
       <pubDate>Sat, 21 Nov 2026 10:19:38 +0000</pubDate>
       <media:group>
         <media:content url="https://pbs.twimg.com/media/HXpEVyoXYAAlLfK.jpg" medium="image"/>
+      </media:group>
+    </item>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2123952031765577825</link>
+      <description>Are you ready to #SMASH ????🔥🔥🔥 </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2123952031765577825</guid>
+      <pubDate>Sat, 21 Nov 2026 01:30:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HXnLGnhaQAAls76.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HXnLGneaEAA1Ta8.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HXnLGnlbIAEF96H.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HXnLGnla0AA6tUZ.jpg" medium="image"/>
       </media:group>
     </item>
   </channel>
