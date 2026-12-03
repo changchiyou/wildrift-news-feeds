@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:42:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:59:14 +0000</lastBuildDate>
     <item>
       <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
       <link>https://x.com/wildrift/status/2127221133636223217</link>
@@ -119,23 +119,6 @@ Kai’Sa, Akali, and Evelynn when Ahri hits the high note: 🤩😱🎉👏 #FIR
         <media:content url="https://pbs.twimg.com/media/HYBB_ONXkAAEMwF.jpg" medium="image"/>
         <media:content url="https://pbs.twimg.com/media/HYBB_OmW8AAyaXg.jpg" medium="image"/>
         <media:content url="https://pbs.twimg.com/media/HYBB_OYW0AApb06.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2125537538764922933</link>
-      <description>⚒️ Patch Notes 7.3g ⚒️ 
-
-🏹 Vayne, Irelia &amp;amp; Garen get some love
-🐉 Smolder gets his wings clipped
-⚔️ Marksman power gets tuned
-🎲 New builds to try in AAA ARAM!
-Check out the latest patch notes! 👇
-https://t.co/Z8C1XalZ9c </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2125537538764922933</guid>
-      <pubDate>Wed, 25 Nov 2026 10:30:14 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HX9tIIlWcAALKYG.jpg" medium="image"/>
       </media:group>
     </item>
   </channel>
