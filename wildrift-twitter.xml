@@ -7,7 +7,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:59:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:06:04 +0000</lastBuildDate>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2128670684398186771</link>
+      <description>Lurk, burrow, and dominate. Here's a quick rundown on how to elevate your Rek'Sai game 🦈 </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2128670684398186771</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:14 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HYqOtLuXoAAQg9N.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HYqOtNKXcAAmmMR.jpg" medium="image"/>
+      </media:group>
+    </item>
     <item>
       <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
       <link>https://x.com/wildrift/status/2127221133636223217</link>
@@ -73,52 +84,6 @@ https://t.co/MXEVKjfreD</description>
         <media:content url="https://pbs.twimg.com/media/HYKC2GPWQAAeMuf.jpg" medium="image"/>
         <media:content url="https://pbs.twimg.com/media/HYKC2GjWkAAmjHq.jpg" medium="image"/>
         <media:content url="https://pbs.twimg.com/media/HYKC2HAXcAEn1aZ.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2126164173285421397</link>
-      <description>Nobody: 
-Kai’Sa, Akali, and Evelynn when Ahri hits the high note: 🤩😱🎉👏 #FIRESTARTER </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2126164173285421397</guid>
-      <pubDate>Fri, 27 Nov 2026 04:00:15 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HYGnC2LWYAA7PUq.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🎬</title>
-      <link>https://x.com/wildrift/status/2126133937395163638</link>
-      <description>A true predator adapts to any environment. The queen reigns supreme on December 4th UTC.
-👑Rek'Sai
-🌳💀Elderwood Rek'Sai </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2126133937395163638</guid>
-      <pubDate>Fri, 27 Nov 2026 02:00:06 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/ext_tw_video_thumb/2126132710703845376/pu/img/Cs6-QuJZKq6-ioX3.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2125779125575012547</link>
-      <description>This moon needs tending AND blasting 🌕👽 </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2125779125575012547</guid>
-      <pubDate>Thu, 26 Nov 2026 02:30:13 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HYBI2S_W4AAKh33.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYBI2SyW8AEDI9-.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2125771581724967316</link>
-      <description>The cosmos is thick with possibilities! But also aliens. Lots of aliens. 🚀👽 </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2125771581724967316</guid>
-      <pubDate>Thu, 26 Nov 2026 02:00:14 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HYBB_ONXkAAEMwF.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYBB_OmW8AAyaXg.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYBB_OYW0AApb06.jpg" medium="image"/>
       </media:group>
     </item>
   </channel>
