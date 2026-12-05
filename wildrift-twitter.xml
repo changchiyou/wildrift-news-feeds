@@ -7,7 +7,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:41:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:52:24 +0000</lastBuildDate>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2129048173444296915</link>
+      <description>Wake up sleepy head, the heist is on 💤💥 </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2129048173444296915</guid>
+      <pubDate>Sat, 05 Dec 2026 03:00:15 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HYvmB0HWMAAb1NA.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HYvmBzeWkAAGmJN.jpg" medium="image"/>
+      </media:group>
+    </item>
     <item>
       <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
       <link>https://x.com/wildrift/status/2128670684398186771</link>
@@ -49,42 +60,6 @@
 https://t.co/MXEVKjfreD</description>
       <guid isPermaLink="false">https://x.com/wildrift/status/2126858748505251885</guid>
       <pubDate>Sun, 29 Nov 2026 02:00:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2126511453045674327</link>
-      <description>Always the center of attention. Watch the flawless pop diva's style evolve across every era👑 #FIRESTARTER </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2126511453045674327</guid>
-      <pubDate>Sat, 28 Nov 2026 03:00:13 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HYLi5VDWQAAxtqH.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYLi5UUWgAEyAf6.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYLi5U5XkAA1-Ao.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2126496356579647864</link>
-      <description>The broodmother has claimed these lands – venture within at your peril 💀👑 </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2126496356579647864</guid>
-      <pubDate>Sat, 28 Nov 2026 02:00:14 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HYLVKrPWYAAjMlR.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYLVKqbWEAAQMWk.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2126405844346556724</link>
-      <description>You stepped up and made your mark! Epic photo ops, cool installations, and unreal energy. The community turned up the vibes. Which spot was your favorite? 📍🔥 #wildrift #SMASH </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2126405844346556724</guid>
-      <pubDate>Fri, 27 Nov 2026 20:00:34 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HYKC2GKXwAAXwFM.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYKC2GPWQAAeMuf.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYKC2GjWkAAmjHq.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYKC2HAXcAEn1aZ.jpg" medium="image"/>
-      </media:group>
     </item>
   </channel>
 </rss>
