@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 22:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:49:31 +0000</lastBuildDate>
     <item>
       <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
       <link>https://x.com/wildrift/status/2129048173444296915</link>
@@ -41,25 +41,6 @@
         <media:content url="https://pbs.twimg.com/media/HYVoWQnXUAAz7rZ.jpg" medium="image"/>
         <media:content url="https://pbs.twimg.com/media/HYVoWQyWoAAFXSz.jpg" medium="image"/>
       </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2126873838218584570</link>
-      <description>After SMASH is before SMASH. What do you want to see at next year’s SMASH event? Drop your ideas in the comments🧾🎉 </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2126873838218584570</guid>
-      <pubDate>Sun, 29 Nov 2026 03:00:13 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HYQsfBSWAAAzAJm.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X</title>
-      <link>https://x.com/wildrift/status/2126858748505251885</link>
-      <description>Don’t trust the ground beneath your feet–she can sense your every move. Rek’Sai starts her hunt on December 4th UTC 🪏👑
-
-https://t.co/MXEVKjfreD</description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2126858748505251885</guid>
-      <pubDate>Sun, 29 Nov 2026 02:00:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
