@@ -7,7 +7,17 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:40:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:07:34 +0000</lastBuildDate>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2129757843783852337</link>
+      <description>Light or dark, which side are you choosing? Either way these goodies are iconic 😉 </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2129757843783852337</guid>
+      <pubDate>Mon, 07 Dec 2026 02:00:13 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HY5reMqX0AArTpc.jpg" medium="image"/>
+      </media:group>
+    </item>
     <item>
       <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
       <link>https://x.com/wildrift/status/2129048173444296915</link>
@@ -28,18 +38,6 @@
       <media:group>
         <media:content url="https://pbs.twimg.com/media/HYqOtLuXoAAQg9N.jpg" medium="image"/>
         <media:content url="https://pbs.twimg.com/media/HYqOtNKXcAAmmMR.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2127221133636223217</link>
-      <description>We come bearing bells, beatdowns, and a bagful of goodies. Get a full overview over the final stretch of the patch 🎁🎄 </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2127221133636223217</guid>
-      <pubDate>Mon, 30 Nov 2026 02:00:14 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HYVoWQaXUAAN7IQ.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYVoWQnXUAAz7rZ.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYVoWQyWoAAFXSz.jpg" medium="image"/>
       </media:group>
     </item>
   </channel>
