@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>League of Legends: Wild Rift (@wildrift) / Twitter</title>
+    <link>https://x.com/wildrift</link>
+    <description>League of Legends: Wild Rift (@wildrift) / Twitter</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 08 Dec 2026 16:23:50 +0000</lastBuildDate>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2130241062107029724</link>
+      <description>How do your thumbs measure up to an esports legend? Find out in real-time 👍#wildrift #thumbsup </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2130241062107029724</guid>
+      <pubDate>Tue, 08 Dec 2026 10:00:21 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HZAi9QSWIAA_4pq.jpg" medium="image"/>
+      </media:group>
+    </item>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🎬</title>
+      <link>https://x.com/wildrift/status/2130120186690674703</link>
+      <description>Unbothered. Lubricated. Happy. In My Lane. Focused. Flourishing. Enjoy a job well done on December 18th UTC.
+
+🤖🧹Robot Cleaner Skarner </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2130120186690674703</guid>
+      <pubDate>Tue, 08 Dec 2026 02:00:02 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/ext_tw_video_thumb/2130118981331697666/pu/img/6FnJ_2Zt1qgq8rBs.jpg" medium="image"/>
+      </media:group>
+    </item>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2129757843783852337</link>
+      <description>Light or dark, which side are you choosing? Either way these goodies are iconic 😉 </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2129757843783852337</guid>
+      <pubDate>Mon, 07 Dec 2026 02:00:13 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HY5reMqX0AArTpc.jpg" medium="image"/>
+      </media:group>
+    </item>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2129048173444296915</link>
+      <description>Wake up sleepy head, the heist is on 💤💥 </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2129048173444296915</guid>
+      <pubDate>Sat, 05 Dec 2026 03:00:15 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HYvmB0HWMAAb1NA.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HYvmBzeWkAAGmJN.jpg" medium="image"/>
+      </media:group>
+    </item>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2128670684398186771</link>
+      <description>Lurk, burrow, and dominate. Here's a quick rundown on how to elevate your Rek'Sai game 🦈 </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2128670684398186771</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:14 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HYqOtLuXoAAQg9N.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HYqOtNKXcAAmmMR.jpg" medium="image"/>
+      </media:group>
+    </item>
+  </channel>
+</rss>
