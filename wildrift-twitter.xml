@@ -7,7 +7,31 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:52:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:19:42 +0000</lastBuildDate>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2131275943872213169</link>
+      <description>Find out once and for all, who’s the greatest Sylas of ‘em all 👍 Live on our main Youtube channel! #wildrift #thumbsup </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2131275943872213169</guid>
+      <pubDate>Fri, 11 Dec 2026 06:32:36 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HZPQLTIW8AAGBT3.jpg" medium="image"/>
+      </media:group>
+    </item>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🎬</title>
+      <link>https://x.com/wildrift/status/2131207349230551274</link>
+      <description>Good versus evil…but which is which? You know what to choose on December 18th UTC.
+💥⚔️Dark Iconoclast Warwick
+💥⚔️Iconoclast Aatrox
+☀️⚔️Light Iconoclast Warwick
+☀️⚔️Iconoclast Vayne </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2131207349230551274</guid>
+      <pubDate>Fri, 11 Dec 2026 02:00:02 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/ext_tw_video_thumb/2131206141325541378/pu/img/kxVgy6UW-VoRATzk.jpg" medium="image"/>
+      </media:group>
+    </item>
     <item>
       <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
       <link>https://x.com/wildrift/status/2130845019871363113</link>
@@ -127,17 +151,6 @@ Tune in for the deep dive on December 10th UTC!
       <media:group>
         <media:content url="https://pbs.twimg.com/media/HYvmB0HWMAAb1NA.jpg" medium="image"/>
         <media:content url="https://pbs.twimg.com/media/HYvmBzeWkAAGmJN.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2128670684398186771</link>
-      <description>Lurk, burrow, and dominate. Here's a quick rundown on how to elevate your Rek'Sai game 🦈 </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2128670684398186771</guid>
-      <pubDate>Fri, 04 Dec 2026 02:00:14 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HYqOtLuXoAAQg9N.jpg" medium="image"/>
-        <media:content url="https://pbs.twimg.com/media/HYqOtNKXcAAmmMR.jpg" medium="image"/>
       </media:group>
     </item>
   </channel>
