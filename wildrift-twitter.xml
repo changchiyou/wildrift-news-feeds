@@ -7,7 +7,19 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 12:32:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:14:19 +0000</lastBuildDate>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2132264370553995471</link>
+      <description>Here are the best SMASH moments 🎉Amazing cosplays, guest appearances, and on-site gaming activities and more. And of course huge congratulations to our new champions: NEKO 🏆✨ 
+See you next SMASH 👊 #wildrift #SMASH </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2132264370553995471</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:16 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HZdTJQpWYAAFpyn.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HZdTJPXXMAAFxwI.jpg" medium="image"/>
+      </media:group>
+    </item>
     <item>
       <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
       <link>https://x.com/wildrift/status/2131569788056903911</link>
@@ -170,16 +182,6 @@ Tune in for the deep dive on December 10th UTC!
       <pubDate>Tue, 08 Dec 2026 02:00:02 +0000</pubDate>
       <media:group>
         <media:content url="https://pbs.twimg.com/ext_tw_video_thumb/2130118981331697666/pu/img/6FnJ_2Zt1qgq8rBs.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
-      <link>https://x.com/wildrift/status/2129757843783852337</link>
-      <description>Light or dark, which side are you choosing? Either way these goodies are iconic 😉 </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2129757843783852337</guid>
-      <pubDate>Mon, 07 Dec 2026 02:00:13 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/media/HY5reMqX0AArTpc.jpg" medium="image"/>
       </media:group>
     </item>
   </channel>
