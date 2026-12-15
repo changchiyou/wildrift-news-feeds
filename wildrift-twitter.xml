@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:06:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:32:07 +0000</lastBuildDate>
     <item>
       <title>League of Legends: Wild Rift (@wildrift) on X</title>
       <link>https://x.com/wildrift/status/2132537113136554107</link>
@@ -177,18 +177,6 @@ Tune in for the deep dive on December 10th UTC!
       <pubDate>Tue, 08 Dec 2026 10:00:21 +0000</pubDate>
       <media:group>
         <media:content url="https://pbs.twimg.com/media/HZAi9QSWIAA_4pq.jpg" medium="image"/>
-      </media:group>
-    </item>
-    <item>
-      <title>League of Legends: Wild Rift (@wildrift) on X 🎬</title>
-      <link>https://x.com/wildrift/status/2130120186690674703</link>
-      <description>Unbothered. Lubricated. Happy. In My Lane. Focused. Flourishing. Enjoy a job well done on December 18th UTC.
-
-🤖🧹Robot Cleaner Skarner </description>
-      <guid isPermaLink="false">https://x.com/wildrift/status/2130120186690674703</guid>
-      <pubDate>Tue, 08 Dec 2026 02:00:02 +0000</pubDate>
-      <media:group>
-        <media:content url="https://pbs.twimg.com/ext_tw_video_thumb/2130118981331697666/pu/img/6FnJ_2Zt1qgq8rBs.jpg" medium="image"/>
       </media:group>
     </item>
   </channel>
