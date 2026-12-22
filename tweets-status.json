@@ -1,14 +1,9 @@
 {
- "updated_at": "2026-12-21T21:33:34.834577+00:00",
- "run_id": "50903974511",
- "run_url": "https://github.com/changchiyou/wildrift-news-feeds/actions/runs/50903974511",
- "last_rc": 0,
+ "updated_at": "2026-12-22T03:10:22.413001+00:00",
+ "run_id": "50960228775",
+ "run_url": "https://github.com/changchiyou/wildrift-news-feeds/actions/runs/50960228775",
+ "last_rc": 1,
  "history": [
-  {
-   "run_id": "47379054394",
-   "ts": "2026-12-04T16:44:34.047364+00:00",
-   "rc": 0
-  },
   {
    "run_id": "47448632062",
    "ts": "2026-12-04T23:42:39.140940+00:00",
@@ -243,6 +238,11 @@
    "run_id": "50903974511",
    "ts": "2026-12-21T21:33:34.834577+00:00",
    "rc": 0
+  },
+  {
+   "run_id": "50960228775",
+   "ts": "2026-12-22T03:10:22.413001+00:00",
+   "rc": 1
   }
  ]
 }
