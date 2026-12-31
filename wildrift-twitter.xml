@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>League of Legends: Wild Rift (@wildrift) / Twitter</title>
+    <link>https://x.com/wildrift</link>
+    <description>League of Legends: Wild Rift (@wildrift) / Twitter</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 31 Dec 2026 00:56:33 +0000</lastBuildDate>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2138107859766333779</link>
+      <description>Splendor and serenity, a lethal combo ⚔️☀️👑 </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2138107859766333779</guid>
+      <pubDate>Wed, 30 Dec 2026 03:00:12 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HawVxBpW4AEpddQ.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HawVxB4WIAADf6D.jpg" medium="image"/>
+      </media:group>
+    </item>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2138100314800542039</link>
+      <description>Here to make a wild mess of foes AND the house  🫧⚔️💥 </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2138100314800542039</guid>
+      <pubDate>Wed, 30 Dec 2026 02:30:13 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HawO53GW4AAm5MO.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HawO52FWUAAk5Rb.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HawO52QXIAAEtap.jpg" medium="image"/>
+      </media:group>
+    </item>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🎬</title>
+      <link>https://x.com/wildrift/status/2137737899932086534</link>
+      <description>The chaos crew is here, including clean-up service. Get all kinds of messy and don’t miss out on our new Wild Pass on January 7th UTC.
+☀️👑 Dawnbringer Viego Mythic Chroma
+😈👑 Nightmare Lord Mordekaiser
+🤖🫧 Bubble Bash Blitzcrank
+✂️💥 Craft Knife Nocturne
+⚔️🎋 Bamboo Blade </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2137737899932086534</guid>
+      <pubDate>Tue, 29 Dec 2026 02:30:07 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/ext_tw_video_thumb/2137736673500790784/pu/img/SxWjhTNZ-9PFZKI-.jpg" medium="image"/>
+      </media:group>
+    </item>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2136643208402596249</link>
+      <description>Holiday moods are settling in. What about yours? Share your favorite in-game Christmas moments 🎁 </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2136643208402596249</guid>
+      <pubDate>Sat, 26 Dec 2026 02:00:12 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HabhrOPXYAAyk_L.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HabhrOHXgAA-gpt.jpg" medium="image"/>
+        <media:content url="https://pbs.twimg.com/media/HabhrOHXUAAd2-s.jpg" medium="image"/>
+      </media:group>
+    </item>
+    <item>
+      <title>League of Legends: Wild Rift (@wildrift) on X 🌄</title>
+      <link>https://x.com/wildrift/status/2135918441185857896</link>
+      <description>🎵 Frolic’ in a winter poro land 🎄🎵 </description>
+      <guid isPermaLink="false">https://x.com/wildrift/status/2135918441185857896</guid>
+      <pubDate>Thu, 24 Dec 2026 02:00:14 +0000</pubDate>
+      <media:group>
+        <media:content url="https://pbs.twimg.com/media/HaROgF3WsAEjkpv.jpg" medium="image"/>
+      </media:group>
+    </item>
+  </channel>
+</rss>
